@@ -1,0 +1,20 @@
+{
+  "name": "nba_api",
+  "package": "nba_api",
+  "version": "1.0.0",
+  "title": "مكتبة nba_api — مكتبة nba_api للغة APL للغة APL",
+  "description": "مكتبة nba_api للغة APL. كلمات عربية للغة APL تلف حزمة nba_api.",
+  "entry": "nba_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nba_api"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nba_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nba_api"
+}
