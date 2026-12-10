@@ -3,7 +3,7 @@
  "package": "nba_api",
  "version": "1.0.0",
  "title": "مكتبة nba_api للغة APL",
- "description": "مكتبة nba_api للغة APL. كلمات عربية للغة APL تلف حزمة nba_api.",
+ "description": "جلب بيانات الدوري الأمريكي لكرة السلة بأسماء عربية: إحصاءات اللاعبين والنتائج المباشرة.",
  "entry": "nba_api_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
